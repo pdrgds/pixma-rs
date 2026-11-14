@@ -17,3 +17,6 @@ tokio.workspace = true
 mdns-sd.workspace = true
 anyhow.workspace = true
 hostname = "0.4"
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["test-util"] }
